@@ -154,6 +154,10 @@ a:-webkit-any-link {
 .lilGap {
     height: 25px;
 }
+
+#titanGap {
+    height: 20px;
+}
 .sectionHeader {
     display: flex;
     flex-direction: column;
@@ -174,6 +178,31 @@ a:-webkit-any-link {
 }
 #resumeHeader {
     font-size: 5vw;
+}
+
+.resumeLinkBlock {
+    display: flex;
+    height: 120px;
+    justify-content: center;
+    align-items: center;
+}
+
+.resumeLinkButton {
+    border-radius: 10px;
+    height: 80px;
+    width: 160px;
+    background-color: slateblue;
+    color: white;
+    text-align: center;
+    vertical-align: center;
+    transition: .3s;
+}
+
+.resumeLinkButton:hover {
+    height: 100px;
+    width: 200px;
+    font-size: 1.4vw;
+    transition: .3s;
 }
 
 .projectsArticle {
@@ -197,7 +226,7 @@ a:-webkit-any-link {
     margin-top: 4%;
 }
 #titanPhotos img {
-    width: 80%;
+    width: 70%;
     height: auto;
     border-radius: 30px;
 }
